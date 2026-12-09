@@ -46,11 +46,15 @@ g++ --version
 ## Usage
 
 ```bash
-# 1. Jalankan seluruh tes publik
+# 1. Jalankan seluruh tes publik (Linux/macOS)
 ./build.sh test
 
-# 2. Jalankan aplikasi kasir (menu angka)
+# 2. Jalankan aplikasi kasir (Linux/macOS)
 ./build.sh run
+
+# 3. Windows (MinGW/MSYS2, dari cmd)
+build.bat test
+build.bat run
 
 # 3. Buat branch baru untuk setiap quest
 git checkout -b bugfix/hashmap-remove-size

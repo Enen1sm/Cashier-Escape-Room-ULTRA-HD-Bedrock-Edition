@@ -50,11 +50,14 @@ git clone https://github.com/muhammadzaini213/Cashier-Escape-Room-ULTRA-HD-Bedro
 # 2. Masuk ke folder proyek
 cd Cashier-Escape-Room-ULTRA-HD-Bedrock-Edition
 
-# 3. Jalankan tes publik
+# 3. Jalankan tes publik (Linux/macOS)
 ./build.sh test
 
-# 4. Jalankan aplikasi kasir
+# 4. Jalankan aplikasi kasir (Linux/macOS)
 ./build.sh run
+
+# 5. Windows (MinGW/MSYS2, dari cmd)
+build.bat test
 ```
 
 Kebutuhan: **compiler C++17**. Tanpa Maven, Gradle, atau dependensi lain.
@@ -126,7 +129,7 @@ Ditegakkan oleh `PolicyTest` di `src/test/toko/`:
 3. Tulis judul yang jelas dan badan PR berisi:
    - ringkasan perubahan,
    - issue yang ditutup (`Closes #N`),
-   - cara menguji (`./build.sh test`),
+   - cara menguji (`./build.sh test` (Linux/macOS) atau `build.bat test` (Windows)),
    - catatan risiko atau perubahan perilaku.
 4. Pastikan CI hijau dan semua tes publik lulus.
 
@@ -151,7 +154,7 @@ git checkout review/pr-<nomor-PR>
 
 - [ ] Satu PR untuk satu quest.
 - [ ] Branch dibuat dari `main` terbaru.
-- [ ] `./build.sh test` lulus.
+- [ ] `./build.sh test` (Linux/macOS) atau `build.bat test` (Windows) lulus.
 - [ ] Tes baru gagal sebelum perbaikan (untuk bug) dan lulus sesudahnya.
 - [ ] Tidak mengubah atau menghapus tes lama.
 - [ ] `PolicyTest` lulus.
