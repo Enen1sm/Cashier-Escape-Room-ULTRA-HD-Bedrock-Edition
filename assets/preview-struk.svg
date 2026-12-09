@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Struk hasil checkout">
+  <rect width="640" height="360" fill="#1b1b1b"/>
+  <rect x="0" y="0" width="640" height="6" fill="#fed001"/>
+  <rect x="0" y="354" width="640" height="6" fill="#fed001"/>
+  <rect x="32" y="32" width="576" height="296" fill="#2d2d2d" rx="6"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#d9d9d9">
+    <text x="56" y="72" fill="#fed001">=== STRUK TOKO ===</text>
+    <text x="56" y="108">A1 Beras 5kg   2 x Rp68.000 = Rp136.000</text>
+    <text x="56" y="132">B2 Minyak 1L   1 x Rp17.500 = Rp17.500</text>
+    <text x="56" y="168">Subtotal: Rp153.500</text>
+    <text x="56" y="192">TOTAL: Rp138.150</text>
+    <line x1="56" y1="212" x2="584" y2="212" stroke="#1b1b1b" stroke-width="1"/>
+    <text x="56" y="244" fill="#8f8f8f">Antrian: 1 struk menunggu</text>
+    <text x="56" y="276" fill="#8f8f8f">Uang long rupiah, tanpa float</text>
+  </g>
+</svg>

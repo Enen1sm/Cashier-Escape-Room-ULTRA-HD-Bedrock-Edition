@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Menu kasir terminal">
+  <rect width="640" height="360" fill="#1b1b1b"/>
+  <rect x="0" y="0" width="640" height="6" fill="#fed001"/>
+  <rect x="0" y="354" width="640" height="6" fill="#fed001"/>
+  <text x="32" y="52" font-family="DM Sans, Inter, sans-serif" font-size="22" font-weight="700" fill="#fafafa">KASIR TOKO</text>
+  <text x="608" y="52" text-anchor="end" font-family="DM Sans, Inter, sans-serif" font-size="13" fill="#8f8f8f">GitHub exam</text>
+  <line x1="32" y1="70" x2="608" y2="70" stroke="#2d2d2d" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#d9d9d9">
+    <text x="32" y="104">Keranjang: 2 baris | Antrian: 1</text>
+    <text x="32" y="136">1. Lihat katalog</text>
+    <text x="32" y="160">2. Tambah barang ke keranjang</text>
+    <text x="32" y="184">3. Hapus barang dari keranjang</text>
+    <text x="32" y="208">4. Undo          5. Atur diskon</text>
+    <text x="32" y="232">6. Lihat struk   7. Checkout</text>
+    <text x="32" y="256">8. Layani antrian  0. Keluar</text>
+    <text x="32" y="296" fill="#fed001">Pilih: 7</text>
+    <text x="32" y="320" fill="#8f8f8f">Struk masuk antrian (1 menunggu).</text>
+  </g>
+</svg>
