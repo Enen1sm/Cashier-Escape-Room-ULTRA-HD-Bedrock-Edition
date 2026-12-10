@@ -54,6 +54,7 @@ public:
         T v = head->value;
         Node* old = head;
         head = head->next;
+        if (head == nullptr) tail = nullptr;
         delete old;
         --sz;
         return v;
