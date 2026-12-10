@@ -47,7 +47,7 @@ public:
         return 0;
     }
 
-    std::vector<T> toArray() const { return std::vector<T>(data.begin(), data.end() - 1); }
+    std::vector<T> toArray() const { return data; }
 
     void pushAll(std::initializer_list<T> values) {
         for (auto it = values.end(); it != values.begin();) { --it; push(*it); }
